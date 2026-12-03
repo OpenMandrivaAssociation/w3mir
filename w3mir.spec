@@ -1,5 +1,5 @@
 %define version 1.0.10
-%define release 9
+%define release 10
 
 Summary:	All purpose HTTP copying and mirroring tool
 Name: 		w3mir
@@ -7,7 +7,7 @@ Version: 	%{version}
 Release: 	%{release}
 License:	GPL or Artistic
 Group:		Development/Perl
-Url:		https://www.cpan.org
+Url:		https://www.cpan.org/
 Source0:	http://search.cpan.org/CPAN/authors/id/J/JA/JANL/%{name}-%{version}.tar.bz2
 BuildArch:	noarch
 BuildRequires:	make
